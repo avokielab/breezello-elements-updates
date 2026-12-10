@@ -1,0 +1,12 @@
+{
+  "android": {
+    "published": false,
+    "version": "0.40.0",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.avokielab.breezello.elements"
+  },
+  "ios": {
+    "published": false,
+    "version": "0.40.0",
+    "storeUrl": "https://apps.apple.com/app/id6827637928"
+  }
+}
